@@ -13,4 +13,4 @@ Dispute Resolution: In the event of a border dispute where two nations claim ove
 Phase 1 (Current): owns and operates the root sequencers to ensure rapid iteration and deployment of the Genesis Pilot.
 Phase 2 (Milestone): Once the network exceeds 10,000,000 active Volumetric Domains and handles >$1B in daily Abelian tolls, initiates the "Root Key Ceremony."
 Phase 3 (Decentralization): The cryptographic root keys to the L3 Matrix are fragmented using a Shamir's Secret Sharing scheme and distributed to 21 global stakeholders (comprising international aviation authorities, leading Eco-DAOs, and tier-one university physics departments).
-Endgame: CYMOS remains the primary hardware manufacturer and software provider, but VANCC owns the map. The map belongs to humanity.
+Endgame: CYMOS remains the primary hardware manufacturer and software provider, but VANCC owns the map. The map belongs to nature.
