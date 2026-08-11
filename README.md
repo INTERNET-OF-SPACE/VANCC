@@ -14,3 +14,4 @@ Phase 1 (Current): owns and operates the root sequencers to ensure rapid iterati
 Phase 2 (Milestone): Once the network exceeds 10,000,000 active Volumetric Domains and handles >$1B in daily Abelian tolls, initiates the "Root Key Ceremony."
 Phase 3 (Decentralization): The cryptographic root keys to the L3 Matrix are fragmented using a Shamir's Secret Sharing scheme and distributed to 21 global stakeholders (comprising international aviation authorities, leading Eco-DAOs, and tier-one university physics departments).
 Endgame: CYMOS remains the primary hardware manufacturer and software provider, but VANCC owns the map. The map belongs to nature.
+0xb5a2778b44e893807bd7af73f0addfac293e58aa
